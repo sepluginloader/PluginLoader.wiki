@@ -1,0 +1,19 @@
+Plugin loader can load mods client side. Due to the fact that the mods are only on the client and not the server, some features may not be possible.
+
+An incomplete list of things that will not work in client side mods:
+- Server side code or networking
+- Adding blocks or editing the behavior of blocks
+- Adding actions to button panels or timer blocks
+- Programmable block APIs
+- Visual scripting
+
+## Rules
+- Avoid adding features that might give an excessive advantage to players in multiplayer
+- No modifying the availability or visibility of DLC in game
+
+## Publishing
+To add a client mod to the list, the instructions are similar to the steps for adding a plugin to the list.
+
+1. Fork the [Plugin Hub](https://github.com/sepluginloader/PluginHub)
+2. Add the xml file to the Plugins\Mods\ folder in the repository
+3. Submit a pull request and wait for it to be approved
