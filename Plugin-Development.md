@@ -26,3 +26,9 @@ To add your project to the list, simply click "Add development folder" at the bo
 Once you have your development plugin in the list, you can delete it, load a new plugin hub file, or switch between debug and release builds in the plugin details menu.
 
 You can use Ctrl + Alt + F5 in the plugin list or in game to restart the game.
+
+## Publishing
+1. Create a GitHub repository for your code
+2. Fork the [Plugin Hub](https://github.com/sepluginloader/PluginHub)
+3. Add your xml file to the Plugins folder in the repository
+4. Submit a pull request and wait for it to be approved
