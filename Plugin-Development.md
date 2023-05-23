@@ -17,6 +17,7 @@ Some features do not work in Plugin Loader yet, but are planned.
 - Plugin Loader doesn't know how to read project files, so make sure there aren't any unnecessary cs files in your repository
 - Don't use assembly name or location
 - No built in auto updating functionality
+- No modifying the functionality or behavior of Plugin Loader itself
 
 ## Testing
 The preferred way to develop plugins is to use the development folder feature. In this mode Plugin Loader will compile your plugin at startup so you don't need to worry about dll files. Once the plugin is loaded you can attach your IDE to the game and you should be able to use breakpoints to debug your code.
