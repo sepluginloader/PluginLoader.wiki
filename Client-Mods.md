@@ -15,5 +15,5 @@ An incomplete list of things that will not work in client side mods:
 To add a client mod to the list, the instructions are similar to the steps for adding a plugin to the list.
 
 1. Fork the [Plugin Hub](https://github.com/sepluginloader/PluginHub)
-2. Add the xml file to the Plugins\Mods\ folder in the repository
+2. Add the xml file to the Plugins\Mods\ folder in the repository ([example](https://github.com/sepluginloader/PluginHub/blob/main/sample-mod))
 3. Submit a pull request and wait for it to be approved
