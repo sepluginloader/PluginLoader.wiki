@@ -1,5 +1,7 @@
 To make a plugin, simply create a class that inherits from `IPlugin`. See the client only template [here](https://github.com/sepluginloader/ClientPluginTemplate) or the server/client template [here](https://github.com/sepluginloader/PluginTemplate).
 
+Plugins can also use session components, [just like mods can](https://github.com/THDigi/SE-ModScript-Examples/blob/master/Data/Scripts/Examples/BasicExample_GameLogicAndSession/Session.cs). An `IPlugin` class is still required. Entity game logic components are not supported.
+
 To use the plugin settings button in the plugin list, create a `public void OpenConfigDialog()` method in your `IPlugin` class.
 
 ## Dependencies
