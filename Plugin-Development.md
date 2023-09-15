@@ -9,7 +9,7 @@ Dependencies that are packaged with Plugin Loader:
 - Harmony 2.2.2
 - Newtonsoft.json 13.0.3
 
-To include any other dependencies, you must include them in the Plugin Hub xml file as specified in the [example](https://github.com/sepluginloader/PluginHub/blob/main/sample-github).
+To include any other dependencies, you must include them in the Plugin Hub xml file as specified in the [example](https://github.com/sepluginloader/PluginHub/blob/main/sample-github). Don't add any other dependencies unless they are absolutely necessary for your plugin to work. 
 
 ## Asset Files
 To include use any assets in your project, add the path to your assets folder as specified in the Plugin Hub [example](https://github.com/sepluginloader/PluginHub/blob/main/sample-github) file. Plugin Loader will call the `public void LoadAssets(string)` method in your `IPlugin` class with the full path to the assets folder before the `Init` function.
