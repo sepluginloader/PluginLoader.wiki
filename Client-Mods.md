@@ -3,8 +3,7 @@ Plugin loader can load mods client side. Due to the fact that the mods are only 
 An incomplete list of things that will not work in client side mods:
 - Server side code or networking
 - Adding blocks or editing the behavior of blocks
-- Adding actions to button panels or timer blocks
-- Programmable block APIs
+- Adding actions to button panels, timer blocks, or programmable blocks
 - Visual scripting
 
 ## Rules
