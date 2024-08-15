@@ -1,4 +1,4 @@
-To make a plugin, simply create a class that inherits from `IPlugin`. See the client only template [here](https://github.com/sepluginloader/ClientPluginTemplate) or the server/client template [here](https://github.com/sepluginloader/PluginTemplate).
+To make a plugin, simply create a class that inherits from `IPlugin`. See the client only template [here](https://github.com/sepluginloader/ClientPluginTemplate) or the server/client template [here](https://github.com/sepluginloader/PluginTemplate). Remember, Space Engineers is a .Net Framework game, so you must use .Net Framework 4.8 and c# language version 7.3 in your projects.
 
 Plugins can also use session components, [just like mods can](https://github.com/THDigi/SE-ModScript-Examples/blob/master/Data/Scripts/Examples/BasicExample_GameLogicAndSession/Session.cs). An `IPlugin` class is still required. Entity game logic components are not supported.
 
@@ -16,6 +16,7 @@ To include any assets in your project, add the path to your assets folder as spe
 
 ## Rules
 - Avoid adding features that might give an excessive advantage to players in multiplayer
+- Use .Net Framework 4.8
 - Use C# version 7.3 maximum
 - No modifying the mod API whitelist
 - No modifying the availability or visibility of DLC in game
