@@ -17,8 +17,8 @@ To include any assets in your project, add the path to your assets folder as spe
 ## Rules
 - Avoid adding features that might give an excessive advantage to players in multiplayer
 - Use .Net Framework 4.8
-- Use C# version 7.3 maximum
-- Do not use ImplicitUsings
+- Use C# version 7.3 maximum (LangVersion in .csproj file)
+- Do not use implicit usings (ImplicitUsings in .csproj file)
 - No modifying the mod API whitelist
 - No modifying the availability or visibility of DLC in game
 - Do not use the Harmony reverse patch feature or the `HarmonyReversePatch` attribute
