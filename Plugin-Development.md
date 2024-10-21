@@ -43,3 +43,5 @@ You can use Ctrl + Alt + F5 in the plugin list or in game to restart the game.
 2. Fork the [Plugin Hub](https://github.com/sepluginloader/PluginHub)
 3. Add your xml file to the Plugins folder in the repository ([example](https://github.com/sepluginloader/PluginHub/blob/main/sample-github))
 4. Submit a pull request and wait for it to be approved
+## Remarks
+- [Linux compatibility](https://github.com/sepluginloader/PluginLoader/wiki/Linux-Compatibility) - Wine/Proton, Steam Deck
