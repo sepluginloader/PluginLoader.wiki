@@ -1,6 +1,6 @@
 **Transpiler patches are not guaranteed to work on Linux**
 
-The reason is that the IL on Linux is somewhat different, the reason for this has not been investigated yet.
+The reason is that the IL on Linux is different, maybe they are using Mono.
 
 Since the transpiler patches depend on the actual IL code, they may fail to produce valid output. It causes SE to abruptly crash at the CLR level, which cannot be caught in C#, therefore it does not produce usable logs. It usually happens while starting the game.
 
